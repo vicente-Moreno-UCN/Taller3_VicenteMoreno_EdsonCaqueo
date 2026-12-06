@@ -1,0 +1,4 @@
+Hipodromo Aurora;1200
+Estadio Zafiro;1600
+Gran Derby de Cristal;2400
+Circuito Esmeralda;3200
