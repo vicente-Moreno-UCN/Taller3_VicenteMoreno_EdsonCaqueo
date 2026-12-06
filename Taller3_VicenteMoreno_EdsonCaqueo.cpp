@@ -1,10 +1,23 @@
-// Taller3_VicenteMoreno_EdsonCaqueo.cpp : Este archivo contiene la función "main". La ejecución del programa comienza y termina ahí.
-//
+// ============================================================================
+// Proyecto : Aura Derby - Taller N°3 (Estructura de Datos)
+// Autores  : Vicente Moreno, Edson Caqueo
+// Curso    : Estructura de Datos - UCN (II-2026)
+// ============================================================================
 
+#include "ConsolaApp.h"
 #include <iostream>
 
-int main()
-{
-    std::cout << "Hello World!\n";
-}
+namespace {
+    void imprimirFirmaAutor() {
+        std::cout << "=========================================\n";
+        std::cout << "Autores: Vicente Moreno & Edson Caqueo\n";
+        std::cout << "Taller N°3 - Estructura de Datos (UCN)\n";
+        std::cout << "=========================================\n\n";
+    }
+} // namespace
 
+int main() {
+    imprimirFirmaAutor();
+    ConsolaApp app("corredoras.csv", "pistas.txt");
+    return app.ejecutar();
+}

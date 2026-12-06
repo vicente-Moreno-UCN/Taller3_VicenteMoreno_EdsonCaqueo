@@ -1,5 +1,5 @@
-#ifndef TALLER3_VICENTEMORENO_EDSONCAQUEO_CORREDORA_H
-#define TALLER3_VICENTEMORENO_EDSONCAQUEO_CORREDORA_H
+﻿#ifndef CORREDORA_H
+#define CORREDORA_H
 
 #include <string>
 
@@ -13,14 +13,14 @@ enum class EstiloCarrera
 
 class Corredora
 {
-private:
+    private:
     int id_;
     std::string nombre_;
     EstiloCarrera estilo_;
     int distanciaBase_;
     int resistencia_;
 
-public:
+    public:
     Corredora();
     Corredora(int id, const std::string& nombre, EstiloCarrera estilo, int distanciaBase, int resistencia);
 
@@ -43,4 +43,4 @@ public:
     static bool esResistenciaValida(int resistencia);
 };
 
-#endif //TALLER3_VICENTEMORENO_EDSONCAQUEO_CORREDORA_H
+#endif // CORREDORA_H

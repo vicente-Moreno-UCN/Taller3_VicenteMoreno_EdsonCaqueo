@@ -1,4 +1,4 @@
-#include "MinHeap.h"
+﻿#include "MinHeap.h"
 #include <stdexcept>
 #include <utility>
 
@@ -51,10 +51,10 @@ void MinHeap::bajar(std::size_t indice) {
 
 void MinHeap::insertar(const Llegada& llegada) {
     datos_.push_back(llegada);
-    if (!datos_.empty())
-    {
-        subir(datos_.size() - 1);
-    }
+if (!datos_.empty())
+{
+    subir(datos_.size() - 1);
+}
 }
 
 bool MinHeap::estaVacio() const {

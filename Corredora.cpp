@@ -1,4 +1,4 @@
-#include "Corredora.h"
+﻿#include "Corredora.h"
 #include <cctype>
 
 Corredora::Corredora()
@@ -32,7 +32,7 @@ return 'I';
 std::string Corredora::getNombreEstilo() const {
     switch (estilo_) {
         case EstiloCarrera::Escapista:   return "Escapista";
-        case EstiloCarrera::Lider: return "Líder";
+        case EstiloCarrera::Lider: return "Lider";
 case EstiloCarrera::Intermedia: return "Intermedia";
 case EstiloCarrera::Remontadora: return "Remontadora";
 }

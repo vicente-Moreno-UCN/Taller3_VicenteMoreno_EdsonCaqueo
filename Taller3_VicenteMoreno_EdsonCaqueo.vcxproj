@@ -23,7 +23,7 @@
     <Keyword>Win32Proj</Keyword>
     <ProjectGuid>{90b23a94-4bc6-48e7-be9a-22b135adf02e}</ProjectGuid>
     <RootNamespace>Taller3VicenteMorenoEdsonCaqueo</RootNamespace>
-    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
@@ -102,6 +102,7 @@
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
@@ -123,7 +124,25 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="CargadorArchivos.cpp" />
+    <ClCompile Include="ConsolaApp.cpp" />
+    <ClCompile Include="Corredora.cpp" />
+    <ClCompile Include="Llegada.cpp" />
+    <ClCompile Include="MinHeap.cpp" />
+    <ClCompile Include="Pista.cpp" />
+    <ClCompile Include="RegistroRecords.cpp" />
+    <ClCompile Include="SimuladorCarrera.cpp" />
     <ClCompile Include="Taller3_VicenteMoreno_EdsonCaqueo.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="CargadorArchivos.h" />
+    <ClInclude Include="ConsolaApp.h" />
+    <ClInclude Include="Corredora.h" />
+    <ClInclude Include="Llegada.h" />
+    <ClInclude Include="MinHeap.h" />
+    <ClInclude Include="Pista.h" />
+    <ClInclude Include="RegistroRecords.h" />
+    <ClInclude Include="SimuladorCarrera.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

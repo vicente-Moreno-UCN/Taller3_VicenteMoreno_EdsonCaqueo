@@ -1,17 +1,17 @@
-#ifndef TALLER3_VICENTEMORENO_EDSONCAQUEO_LLEGADA_H
-#define TALLER3_VICENTEMORENO_EDSONCAQUEO_LLEGADA_H
+﻿#ifndef LLEGADA_H
+#define LLEGADA_H
 
 #include <string>
 
 class Llegada
 {
-private:
+    private:
     int idCorredora_;
     std::string nombreCorredora_;
     int carril_;
     long long tiempoMs_;
 
-public:
+    public:
     Llegada();
     Llegada(int idCorredora, const std::string& nombreCorredora, int carril, long long tiempoMs);
 
@@ -23,4 +23,4 @@ public:
     bool tieneMayorPrioridadQue(const Llegada& otra) const;
 };
 
-#endif //TALLER3_VICENTEMORENO_EDSONCAQUEO_LLEGADA_H
+#endif // LLEGADA_H

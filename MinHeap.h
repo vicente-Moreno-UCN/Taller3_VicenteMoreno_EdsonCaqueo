@@ -1,9 +1,5 @@
-//
-// Created by PC on 06-12-2026.
-//
-
-#ifndef TALLER3_VICENTEMORENO_EDSONCAQUEO_MINHEAP_H
-#define TALLER3_VICENTEMORENO_EDSONCAQUEO_MINHEAP_H
+﻿#ifndef MINHEAP_H
+#define MINHEAP_H
 
 #include "Llegada.h"
 #include <cstddef>
@@ -11,13 +7,13 @@
 
 class MinHeap
 {
-private:
+    private:
     std::vector<Llegada> datos_;
 
     void subir(std::size_t indice);
     void bajar(std::size_t indice);
 
-public:
+    public:
     MinHeap();
 
     void insertar(const Llegada& llegada);
@@ -28,4 +24,4 @@ public:
     void limpiar();
 };
 
-#endif //TALLER3_VICENTEMORENO_EDSONCAQUEO_MINHEAP_H
+#endif // MINHEAP_H

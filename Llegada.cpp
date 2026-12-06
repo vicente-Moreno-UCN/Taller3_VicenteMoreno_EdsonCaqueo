@@ -1,4 +1,4 @@
-#include "Llegada.h"
+﻿#include "Llegada.h"
 
 Llegada::Llegada()
     : idCorredora_(0), nombreCorredora_(""), carril_(0), tiempoMs_(0) { }

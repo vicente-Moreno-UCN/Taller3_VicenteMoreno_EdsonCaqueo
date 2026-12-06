@@ -1,5 +1,5 @@
-#ifndef TALLER3_VICENTEMORENO_EDSONCAQUEO_PISTA_H
-#define TALLER3_VICENTEMORENO_EDSONCAQUEO_PISTA_H
+﻿#ifndef PISTA_H
+#define PISTA_H
 
 #include <string>
 
@@ -12,11 +12,11 @@ enum class FaseCarrera
 
 class Pista
 {
-private:
+    private:
     std::string nombre_;
     int longitudMetros_;
 
-public:
+    public:
     Pista();
     Pista(const std::string& nombre, int longitudMetros);
 
@@ -30,4 +30,4 @@ public:
     static bool esLongitudValida(int longitudMetros);
 };
 
-#endif //TALLER3_VICENTEMORENO_EDSONCAQUEO_PISTA_H
+#endif // PISTA_H

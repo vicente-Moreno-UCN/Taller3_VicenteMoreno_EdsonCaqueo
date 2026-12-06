@@ -1,4 +1,4 @@
-#include "Pista.h"
+﻿#include "Pista.h"
 
 Pista::Pista()
     : nombre_(""), longitudMetros_(1000) { }
@@ -28,15 +28,15 @@ FaseCarrera Pista::obtenerFase(double metrosRecorridos) const {
     }
 
     double proporcion = metrosRecorridos / static_cast<double>(longitudMetros_);
-    if (proporcion <= 0.20)
-    {
-        return FaseCarrera::Salida;
-    }
-    if (proporcion <= 0.60)
-    {
-        return FaseCarrera::Desarrollo;
-    }
-    return FaseCarrera::Final;
+if (proporcion <= 0.20)
+{
+    return FaseCarrera::Salida;
+}
+if (proporcion <= 0.60)
+{
+    return FaseCarrera::Desarrollo;
+}
+return FaseCarrera::Final;
 }
 
 bool Pista::esLongitudValida(int longitudMetros) {
